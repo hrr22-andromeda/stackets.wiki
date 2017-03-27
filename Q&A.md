@@ -1,6 +1,6 @@
 **How do you start the app?**
 1. Go to the root directory ('stackets')
-2. run `node server/server.js` or run `nodemon server/server.js`
+2. run `node server/server.js` or run `nodemon server/server.js` or run `npm start`
 
 ***
 
