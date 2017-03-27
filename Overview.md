@@ -3,9 +3,13 @@ Our app used AngularJS on the front end with BootStrap for styling.  The server 
 The root of our file structure begins with the folder entitled ‘stackets’.
 
 Within the root directory, there are the following folders:
+
 1 - client:  All client side related files exist within this folder.  This folder contains: 
 * css: A folder for saving our stylesheets.
 * img: A folder for saving images used in the site, however we used no images.
 * js: A folder where all angular front-end controllers are saved.
 * partials: A folder where all the html front-end partials are saved.
 * index.html:  this is the main index.html page which references all the partials and front-end controllers.
+
+
+2 - server: 
