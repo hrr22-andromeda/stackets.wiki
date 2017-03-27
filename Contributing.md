@@ -9,5 +9,7 @@
 5. Create an environment variable called `POSTGRES_USER` on your local computer and populate it with your database username.
 6. Seed the database using the command `node snippetData/seeder.js` from the root project directory in the terminal.
 7. Install [nodemon](https://www.npmjs.com/package/nodemon) globally if it is not already installed using the command `npm install -g nodemon`
-7. Run the application using the command `npm start` in the terminal.
+8. Install application dependencies using the command `npm install` from the root project directory in the terminal.
+9. Run the application using the command `npm start` from the root project directory in the terminal.
+10. Navigate to the application running locally using the URL [http://localhost:3000](http://localhost:3000)
 
