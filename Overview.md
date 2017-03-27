@@ -13,3 +13,18 @@ Within the root directory, there are the following folders:
 
 
 2 - **server:** 
+* **config**
+* **
+
+
+3 - **spec:**
+
+
+4 - **docs:**
+
+
+5 - **snippetData:**
+
+
+6 - **other files:**
+
