@@ -13,10 +13,9 @@ Within the root directory, there are the following folders:
 
 
 2 - **server:** 
-* server.js
-  * Initializes express server and serves static client files. Includes a "closeServer" function for the jasmine test suite to use
-* **config**
-* **controllers**
+* server.js: Initializes express server and serves static client files. Includes a "closeServer" function for the jasmine test suite to use
+* **config**: Contains the database file for Sequelize and the routes.js for GET/POST request routing. Routes also redirect users to the home page when an invalid search page is entered, which was necessary since we are using HTML5 mode for the URL (no # or ! for angular sites)
+* **controllers**: Each type of route (e.g. snippets, tags, topics...) is put into a separate controller file, and imported into routes.js
 
 3 - **spec:**
 
