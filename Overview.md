@@ -13,9 +13,10 @@ Within the root directory, there are the following folders:
 
 
 2 - **server:** 
+* server.js
+* * Initializes express server and serves static client files. Includes a "closeServer" function for the jasmine test suite to use
 * **config**
-* **
-
+* **controllers**
 
 3 - **spec:**
 
