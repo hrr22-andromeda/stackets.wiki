@@ -9,6 +9,8 @@
       - Use [the official installer found here](https://www.postgresql.org/download/macosx/) 
    * Windows
       - Use the [official installer found here](https://www.postgresql.org/download/windows/)
+   *  Other OS
+      - See the official PostgreSQL site for [installers and instructions](https://www.postgresql.org/download/).
 3. Start your PostgreSQL database
 4. Create a PostgreSQL database named `stackets` with no password
 5. Create an environment variable called `POSTGRES_USER` on your local computer and populate it with your database username.
