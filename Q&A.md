@@ -18,3 +18,9 @@
 
 ***
 
+
+**How do you reseed the data in the database on heroku?**
+1. Open a terminal window
+2. type `heroku run 'node snippetData/seeder.js'`
+
+***
