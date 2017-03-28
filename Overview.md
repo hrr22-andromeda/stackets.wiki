@@ -18,14 +18,14 @@ Within the root directory, there are the following folders:
 * **controllers**: Each type of route (e.g. snippets, tags, topics...) is put into a separate controller file, and imported into routes.js
 
 3 - **spec:**
+* This contains the basic test suite outline for the SERVER side code. The test cases were not updated towards the end of the development period, so there is only one test failing which references that a table is not related to another table.
+
+4 - **docs:**
+* All files in this folder contain resources and documents that were found relating to this project. This includes original mockup drawings for the original planning phase
+
+5 - **snippetData:**
 * **seeder.js**: The main file that will allow you to reset your database by dropping tables, re-creating them, and populating them with default data again
 * (other files): These *.json files were just a template for each of our project contributors to have our own file space when coming up with real ideas to add sample snippets to our website.
 
-4 - **docs:**
-
-
-5 - **snippetData:**
-
-
 6 - **other files:**
-
+* **Procfile**: When deploying to heroku, this procfile will automatically run server.js to initialize the databases.
