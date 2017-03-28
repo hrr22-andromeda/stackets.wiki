@@ -14,6 +14,8 @@ The `app.js` file documents the modules and `ui.router` views. Each view consist
 * **Featured Snippet View:** This includes the Featured Snippet header and source in the lower right
 * **Search Bar View:** This includes the search bar in the center of the page
 
+The Angular UI.Router code that creates the `home` state, path, and views is as follows:
+
 ```
 .state('home', {
       name: 'home',
@@ -37,4 +39,16 @@ The `app.js` file documents the modules and `ui.router` views. Each view consist
         }
       }
     })
+```
+
+To link between views in the HTML source, you use an anchor tag with the `ui-sref` attribute. An example of this can be found in the navigation bar on lines 21-28 of the index.html file:
+
+```
+            <ul class="nav navbar-nav">
+              <li><a ui-sref="home">Home</a></li>
+              <li><a ui-sref="about">About</a></li>
+              <li><a ui-sref="search">Search</a></li>
+              <li><a ui-sref="add">Add a Snippet</a></li>
+            </ul>
+          </nav>
 ```
