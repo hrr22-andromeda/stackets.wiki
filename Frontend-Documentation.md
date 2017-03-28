@@ -32,7 +32,12 @@ angular.module('stackets', [
 * `client/js/controllers/SearchBarController.js` - Passes search query to the `search-results` state in `$scope.search`
 * `client/js/controllers/SearchResultsController.js` - Calls the `Snippets.getAllSnippets()` function. Associates the search query parameter with `$scope.search`
 * `client/js/controllers/AboutController.js` - No content
-* `client/js/controllers/ViewSnippetController.js` - 
+* `client/js/controllers/ViewSnippetController.js` - Contains functions required to load snippet data into a page.
+* `client/js/controllers/PopularSnippetsController.js` - No content. For future use.
+* `client/js/controllers/RecentSnippetsController.js` - 
+* `client/js/controllers/AddSnippetController.js` - 
+* `client/js/controllers/FeaturedSnippetController.js` - 
+
 ## Angular UI.Router Views
 
 Each view consists of an HTML partial and an Angular Controller. Each major view is appended to the `$stateProvider`. For example, the home page consists of the following modular views:
