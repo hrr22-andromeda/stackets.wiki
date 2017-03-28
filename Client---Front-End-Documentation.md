@@ -9,7 +9,24 @@ Our client-side tech stack includes the following resources/libraries:
 
 The `app.js` file documents the modules and `ui.router` views. 
 
-## Angular Modules and Controllers
+## Angular Modules, Directives and Controllers
+
+```
+angular.module('stackets', [
+  'stackets.services',
+  'stackets.searchBar',
+  'stackets.searchResults',
+  'stackets.home',
+  'stackets.about',
+  'stackets.view',
+  'stackets.popularSnippets',
+  'stackets.recentSnippets',
+  'stackets.addSnippet',
+  'stackets.featuredSnippet',
+  'ui.router',
+  'ui.ace'
+])
+```
 
 ## Angular UI.Router Views
 
