@@ -3,7 +3,12 @@
 ## Getting Started
 
 1. Fork the [repo](https://github.com/hrr22-andromeda/stackets)
-2. Install PostgreSQL if it is not already installed. On a Mac, you can install PostgreSQL using [Homebrew](https://brew.sh/) with the command `brew install postgres` or you can use [the official installer found here](https://www.postgresql.org/download/macosx/). On Windows, you can use the [official installer found here](https://www.postgresql.org/download/windows/).
+2. Install PostgreSQL if it is not already installed. 
+   * Mac
+      - Install PostgreSQL using [Homebrew](https://brew.sh/) with the command `brew install postgres` 
+      - Use [the official installer found here](https://www.postgresql.org/download/macosx/) 
+   * Windows
+      - Use the [official installer found here](https://www.postgresql.org/download/windows/)
 3. Start your PostgreSQL database
 4. Create a PostgreSQL database named `stackets` with no password
 5. Create an environment variable called `POSTGRES_USER` on your local computer and populate it with your database username.
