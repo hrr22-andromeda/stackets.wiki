@@ -1,6 +1,4 @@
-# Contributing
-
-## Getting Started
+# Getting Started
 
 1. Fork the [repo](https://github.com/hrr22-andromeda/stackets)
 2. Install PostgreSQL if it is not already installed. 
